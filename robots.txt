@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://argaphanaantarnusa.co.id/sitemap.xml
